@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4f46e5"/>
+      <stop offset="100%" stop-color="#6366f1"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#bgGrad)"/>
+  <!-- Tree edges -->
+  <path d="M32 20L17 42" stroke="#6ee7b7" stroke-width="3" stroke-linecap="round"/>
+  <path d="M32 20L47 42" stroke="#fcd34d" stroke-width="3" stroke-linecap="round"/>
+  <!-- Cross junction badge -->
+  <circle cx="32" cy="31" r="5.5" fill="#eef2ff" stroke="#4f46e5" stroke-width="2"/>
+  <path d="M30 31H34M32 29V33" stroke="#4f46e5" stroke-width="1.8" stroke-linecap="round"/>
+  <!-- Root Node -->
+  <rect x="23" y="11" width="18" height="11" rx="4" fill="#ffffff"/>
+  <!-- Left Leaf Node -->
+  <rect x="9" y="40" width="16" height="12" rx="4" fill="#10b981"/>
+  <!-- Right Leaf Node -->
+  <rect x="39" y="40" width="16" height="12" rx="4" fill="#f59e0b"/>
+</svg>

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://divide-conquer-max-subarray-visualizer.vercel.app/sitemap.xml

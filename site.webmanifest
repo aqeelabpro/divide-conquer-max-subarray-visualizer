@@ -1,0 +1,16 @@
+{
+  "name": "Divide & Conquer — Maximum Subarray Tree Visualizer",
+  "short_name": "Max Subarray Tree",
+  "description": "Interactive step-by-step recursion tree visualizer for the Maximum Subarray Problem using Divide & Conquer.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#4f46e5",
+  "icons": [
+    {
+      "src": "./assets/logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
